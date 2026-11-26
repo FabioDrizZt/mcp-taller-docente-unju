@@ -62,7 +62,7 @@ def draw_card(y_top, h, title, items, fill_c, border_c, badge_text):
 items_c1 = [
     ('1.1 Identidad y Tono', '• AGENTS.md versionable\n• Rol pedagógico socrático\n• Prohibición de resolver tareas\n• Exigencia de evidencias'),
     ('1.2 Memoria y Cátedra', '• MEMORY.md persistente\n• Convenciones sintácticas\n• Criterios de compilación\n• Contexto curricular estable'),
-    ('1.3 Rúbricas y Skills', '• Rúbricas en Markdown\n• Delimitadores XML/YAML\n• Procedimiento pericial\n• Salida estructurada JSON')
+    ('1.3 Rúbricas y Skills', '• Rúbricas en Markdown\n• Delimitadores XML/YAML\n• Procedimiento pericial\n• Borrador estructurado (MD)')
 ]
 draw_card(155, 305, 'CAPA 1: GOBERNANZA CONTEXTUAL EN TEXTO PLANO', items_c1, c_capa1_bg, c_capa1_border, 'GOBERNANZA')
 
@@ -73,7 +73,7 @@ draw.text((900, 485), '▼  Directivas contextuales y restricciones operativas  
 items_c2 = [
     ('2.1 Agente de Razonamiento', '• Modelo de lenguaje (LLM)\n• Invocación de herramientas\n• Planificación estructurada\n• Auditoría de contratos SDD'),
     ('2.2 Protocolo MCP Local', '• Estándar abierto (Anthropic)\n• Servidor Filesystem seguro\n• Directorios permitidos\n• Principio de mínimo privilegio'),
-    ('2.3 Entorno de Inspección', '• Lectura pericial de código\n• Ejecución de scripts/tests\n• Trazabilidad de operaciones\n• Sandbox local sin nube')
+    ('2.3 Entorno de Inspección', '• Lectura trazable de código\n• Herramientas solo lectura\n• Sin escritura ni terminal\n• Confinamiento local aislado')
 ]
 draw_card(515, 305, 'CAPA 2: INTEROPERABILIDAD PROTOCOLIZADA (MCP)', items_c2, c_capa2_bg, c_capa2_border, 'PROTOCOLO MCP')
 

@@ -1,6 +1,6 @@
-# Metadatos del Manuscrito para Carga en Plataforma OJS (Revista DIFUSIONES)
+# Metadatos del Manuscrito para Carga en Plataforma OJS (Revista DIFUSIONES — Versión Revisada)
 
-> **Nota:** Según las directrices de DIFUSIONES, estos datos **NO** deben figurar en el documento Word (.docx) que se envía a evaluación inicial (para garantizar la revisión a doble ciego). Deben cargarse únicamente en los campos de metadatos del sistema OJS al momento del envío.
+> **Nota:** Según las directrices de DIFUSIONES, estos datos **NO** deben figurar en el documento Word (.docx) que se envía a revisión (para garantizar la evaluación a doble ciego). Deben mantenerse sincronizados únicamente en los campos de metadatos del sistema OJS.
 
 ---
 
@@ -9,19 +9,19 @@
 
 ---
 
-### TÍTULO Y RESUMEN
+### TÍTULO Y RESUMEN (SINCRONIZADOS CON LA VERSIÓN REVISADA)
 
 - **Título en Español:** Integración de Agentes de Inteligencia Artificial y Protocolo MCP en la Evaluación Continua Universitaria: Arquitectura Técnica, Gobernanza Contextual y Requisitos de Seguridad
 
 - **Título en Inglés:** Integration of Artificial Intelligence Agents and the Model Context Protocol in Continuous University Assessment: Technical Architecture, Contextual Governance, and Security Requirements
 
-- **Resumen (298 palabras):**
-  > El avance acelerado de los Modelos de Lenguaje de Gran Escala (LLM) plantea desafíos sustanciales para las prácticas de evaluación en la enseñanza universitaria de la programación. Este artículo técnico presenta el diseño y la implementación de una arquitectura sociotécnica basada en el Protocolo de Contexto de Modelo (*Model Context Protocol*, MCP) y en el principio de supervisión docente activa (*Human-in-the-Loop*, HITL) para asistir la evaluación formativa continua. La arquitectura se organiza en tres capas: gobernanza contextual mediante archivos de texto plano (`AGENTS.md`, `MEMORY.md`, rúbricas analíticas y especificaciones formales de habilidades), interoperabilidad protocolizada con un servidor MCP de sistema de archivos restringido a rutas permitidas y privilegios mínimos, y supervisión docente de los borradores de prediagnóstico generados por el agente. Se describen, además, los instrumentos de transferencia desarrollados: un repositorio plantilla con evaluador automático en Python y flujo de integración continua en GitHub Actions sobre una escala de 100 puntos, y una colección de 35 aplicaciones web interactivas autocontenidas. El trabajo adopta un enfoque de Investigación Basada en el Diseño (DBR) y documenta un pilotaje curricular en dos asignaturas de programación y el diseño y dictado de un taller de transferencia de diez horas reloj, sin presentar datos ni observaciones de participantes como resultados de investigación. Se discuten los requisitos de seguridad conforme a las recomendaciones de OWASP y las implicancias de diseño derivadas de la literatura sobre carga cognitiva y dificultades instrumentales con el control de versiones. Las principales limitaciones son la ausencia de evaluación empírica con participantes, de medición de la calidad pedagógica de las devoluciones y de concordancia con evaluadores humanos. Se concluye que la arquitectura ofrece una base técnica viable y auditable para encauzar la IA hacia una asistencia formativa supervisada, cuya eficacia pedagógica deberá evaluarse en estudios posteriores con las garantías éticas correspondientes.
+- **Resumen (284 palabras — rango normativo: 250 a 300 palabras):**
+  > La expansión de los Modelos de Lenguaje de Gran Escala (LLM) plantea desafíos relevantes para la evaluación formativa universitaria, especialmente cuando las cátedras numerosas dificultan ofrecer devoluciones oportunas y personalizadas. Este artículo técnico comunica los resultados de la primera etapa (diseño e implementación) de un proyecto en curso orientado a asistir la evaluación continua en asignaturas de programación; la evaluación empírica de su impacto corresponde a la etapa siguiente. En términos educativos, el sistema propuesto funciona como un asistente controlado que lee entregas prácticas según la rúbrica de la cátedra y prepara borradores de devolución con preguntas orientadoras —sin entregar soluciones resueltas—, preservando siempre la revisión y decisión final del docente (*Human-in-the-Loop*, HITL). Técnicamente, la arquitectura se estructura en tres capas: gobernanza contextual mediante archivos de texto plano (`AGENTS.md`, `MEMORY.md`, rúbricas analíticas y especificaciones de habilidades), interoperabilidad mediante un servidor local del Protocolo de Contexto de Modelo (*Model Context Protocol*, MCP) restringido a rutas permitidas en modo solo lectura, y supervisión humana activa. Bajo un enfoque de Investigación Basada en el Diseño (DBR), se documentan cuatro ciclos iterativos de refinamiento, una demostración funcional sobre material sintético y ensayos exploratorios de seguridad conforme a las recomendaciones de OWASP, diferenciando controles deterministas de mitigaciones probabilísticas. Asimismo, se describen los instrumentos de transferencia: un repositorio abierto con evaluador automático en Python e integración continua en GitHub Actions —delimitando su alcance estructural frente a la evaluación pedagógica—, un taller docente de diez horas reloj y un catálogo de 35 aplicaciones web interactivas autocontenidas junto con módulos afines. Las limitaciones derivan del carácter exploratorio y preliminar de las verificaciones técnicas; se concluye que la arquitectura conforma una base auditable cuya eficacia pedagógica deberá validarse empíricamente en la siguiente etapa.
 
 - **Palabras Clave:** Evaluación formativa, Agentes de inteligencia artificial, Protocolo de contexto de modelo (MCP), Formación docente, Educación en ciencias de la computación.
 
-- **Abstract (257 palabras):**
-  > The rapid advancement of Large Language Models (LLMs) poses substantial challenges for assessment practices in university programming education. This technical paper presents the design and implementation of a sociotechnical architecture based on the Model Context Protocol (MCP) and the active Human-in-the-Loop (HITL) principle to support continuous formative assessment. The architecture comprises three layers: contextual governance through plain-text files (`AGENTS.md`, `MEMORY.md`, analytical rubrics, and formal skill specifications), protocolized interoperability through a file-system MCP server restricted to allowed paths and least privileges, and teacher supervision of the diagnostic drafts produced by the agent. The paper also describes the transfer instruments developed: a template repository with a Python autograder and a GitHub Actions continuous integration workflow on a 100-point scale, and a collection of 35 self-contained interactive web applications. Following a Design-Based Research (DBR) approach, it documents a curricular pilot in two programming courses and the design and delivery of a ten-hour transfer workshop, without presenting data or observations from participants as research results. Security requirements are discussed in line with OWASP recommendations, together with design implications drawn from the literature on cognitive load and the instrumental difficulties of version control systems. The main limitations are the absence of empirical evaluation with participants, of measures of the pedagogical quality of the feedback, and of agreement with human raters, so no claims are made about learning outcomes or adoption. We conclude that the architecture offers a viable and auditable technical basis for steering AI toward supervised formative assistance, whose pedagogical effectiveness must be assessed in subsequent studies with appropriate ethical safeguards.
+- **Abstract (263 palabras — rango normativo: 250 a 300 palabras):**
+  > The expansion of Large Language Models (LLMs) raises significant challenges for formative assessment in higher education, especially when large cohorts hinder timely and personalized feedback. This technical paper reports the first stage (design and implementation) of an ongoing project aimed at supporting continuous assessment in university programming courses; empirical evaluation of educational impact corresponds to the subsequent stage. From an educational standpoint, the proposed system operates as a governed assistant that inspects student submissions against course rubrics and drafts diagnostic feedback with guiding questions—without providing complete solutions—while keeping final review and pedagogical judgment under teacher control (Human-in-the-Loop, HITL). Technically, the architecture comprises three layers: contextual governance through plain-text files (`AGENTS.md`, `MEMORY.md`, analytical rubrics, and formal skill specifications), protocolized interoperability via a local Model Context Protocol (MCP) filesystem server restricted to allowed read-only directories, and active teacher supervision. Following a Design-Based Research (DBR) approach, the study documents four iterative refinement cycles, a functional demonstration on synthetic material, and exploratory security tests aligned with OWASP guidelines, explicitly distinguishing deterministic safeguards from probabilistic mitigations. It also details the transfer instruments developed: an open template repository with a Python autograder and GitHub Actions continuous integration workflow—clarifying its structural verification scope versus qualitative pedagogical evaluation—a ten-hour faculty training workshop, and a descriptive catalog of 35 self-contained interactive web applications plus complementary course modules. Main limitations stem from the exploratory and preliminary scope of technical checks. We conclude that the architecture provides a traceable and auditable technical foundation whose pedagogical effectiveness, scoring consistency, and learning impact will be empirically evaluated in the next project stage under formal ethical oversight.
 
 - **Keywords:** Formative assessment, Artificial intelligence agents, Model Context Protocol (MCP), Teacher training, Computer science education.
 
@@ -98,48 +98,42 @@ Resolución de adjudicación: Disposición N.º 691-2025 del Consejo del Departa
 
 Período de ejecución: 22 de diciembre de 2025 al 22 de diciembre de 2026
 
-Director del proyecto: Ing. Fabio Argañaraz Azua
+Director del proyecto: Ing. Fabio Damián Argañaraz Azua
 
 Proyecto: Agentes de IA y Protocolo MCP para evaluación continua y autoevaluación en materias de Ingeniería en Informática
 ```
 
 ---
 
-### COMENTARIOS PARA EL EDITOR (Texto para copiar directamente en OJS)
+### COMENTARIOS PARA EL EDITOR — REENVÍO DE VERSIÓN REVISADA (Para copiar directamente en OJS)
 
 ```text
 Estimado Comité Editorial de la Revista DIFUSIONES:
 
-Sometemos a su consideración el manuscrito en la categoría de Artículo Técnico titulado "Integración de Agentes de Inteligencia Artificial y Protocolo MCP en la Evaluación Continua Universitaria: Arquitectura Técnica, Gobernanza Contextual y Requisitos de Seguridad".
+Remitimos la versión revisada del manuscrito en la categoría de Artículo Técnico titulado "Integración de Agentes de Inteligencia Artificial y Protocolo MCP en la Evaluación Continua Universitaria: Arquitectura Técnica, Gobernanza Contextual y Requisitos de Seguridad", junto con la carta detallada de respuesta punto por punto a las observaciones de los/as Revisores/as A y B y la versión actualizada de la Figura 1 en alta resolución (300 DPI).
 
-Declaramos formalmente que:
+En atención a las devoluciones recibidas, se han incorporado mejoras sustanciales:
 
-1. El trabajo es una contribución técnica original e inédita y no se encuentra postulado simultáneamente en otra publicación periódica.
+1. Accesibilidad y contexto educativo (Revisor/a A): se revisó el Resumen (ajustado a 284 palabras) y el Abstract (263 palabras), y se incorporó la subsección 1.1 con una explicación accesible y un ejemplo concreto del flujo formativo y su transferibilidad interdisciplinar.
+2. Caracterización contextual del taller (Revisor/a A): se caracterizaron los perfiles disciplinares convocados (docentes de Ingeniería en Informática/tecnicaturas y estudiantes avanzados/graduados de formación docente en informática educativa), explicitando la ausencia de diagnóstico previo estandarizado y el encuadre sin datos empíricos de participantes.
+3. Rigor metodológico DBR (Revisor/a B): se explicitaron unidades de análisis, criterios de identificación de incidencias y mecanismos de registro (Git, MEMORY.md, SDD.md), añadiendo la Tabla 1 con los cuatro ciclos iterativos DBR.
+4. Reproducibilidad de pruebas funcionales y seguridad OWASP (Revisor/a B): se precisaron entorno, modelos, parámetros por defecto y la distinción entre demostración funcional y validación sistemática (Sección 3.1); se ampliaron condiciones, procedimientos, evidencias y límites de los ensayos OWASP diferenciando controles deterministas de mitigaciones probabilísticas (Sección 3.2, Tabla 2 y Figura 1 actualizada).
+5. Alcance del autograder y catálogo de recursos (Revisor/a B): se distinguió explícitamente entre corrección conceptual (20 pts), verificación estructural (80 pts) y evaluación pedagógica HITL (Sección 3.3), y se incorporó la Tabla 3 con el catálogo descriptivo de las 35 aplicaciones web interactivas, módulos complementarios y modalidades de acceso (Sección 3.4).
+6. Calibración de conclusiones, consideraciones éticas y normas editoriales (Revisor/a B): se moderaron las formulaciones conclusivas en consonancia con el carácter exploratorio, se precisó la distinción entre materiales sintéticos y resguardo en la práctica curricular ordinaria (Sección 6), y se verificó la adecuación completa a APA 7ª edición, extensión reglamentaria (15 páginas), formatos de tablas/figuras y anonimización doble ciego.
 
-2. Los autores declaran no tener conflictos de interés institucionales, profesionales, financieros ni personales en relación con este trabajo.
+Ratificamos la originalidad del trabajo, la ausencia de conflictos de interés, la declaración actualizada sobre uso de IA y los datos de financiamiento institucional (Convocatoria DASS-UCSE 2025, Disposición N.º 691-2025) consignados en los metadatos de la plataforma OJS.
 
-3. El manuscrito remitido ha sido anonimizado exhaustivamente (tanto en su cuerpo de texto como en las propiedades del archivo Word) para dar estricto cumplimiento a la evaluación a doble ciego.
-
-4. La fuente de financiamiento y apoyo institucional corresponde al proyecto acreditado en la Convocatoria DASS-UCSE 2025 adjudicado mediante Disposición N.º 691-2025 del Consejo del DASS (Anexo 1, Orden de Mérito N.º 08, con período de ejecución del 22 de diciembre de 2025 al 22 de diciembre de 2026), cuyos datos identificatorios han sido omitidos del manuscrito principal para preservar la evaluación a doble ciego y registrados en los campos de metadatos de esta plataforma para ser incorporados tras la aceptación.
-
-5. En relación con el alcance del trabajo y las consideraciones éticas, el manuscrito describe el diseño y la implementación de una arquitectura sociotécnica y sus instrumentos de transferencia. No presenta como resultados de investigación datos, métricas de progresión, verbalizaciones, notas de campo ni observaciones correspondientes a participantes humanos. La experiencia formativa se menciona exclusivamente como contexto de diseño de los recursos. Los estudios empíricos posteriores serán sometidos a evaluación ética previa y requerirán consentimiento informado, libre y previo.
-
-6. Se declara el uso de herramientas de inteligencia artificial (Antigravity IDE con modelos Claude 3.7 Sonnet y Gemini 2.5 Pro, y Microsoft Copilot) bajo el título "Declaración sobre uso de IA", exclusivamente para asistencia preliminar de organización, estilo, traducción del abstract y cotejo de directrices editoriales, sin haber sido utilizadas para la generación de datos empíricos ni referencias bibliográficas.
-
-7. Se adjunta de forma separada la Figura 1 en formato PNG de alta resolución (300 DPI reales, ancho 15.24 cm).
-
-Agradecemos su atención y quedamos a su entera disposición.
+Agradecemos nuevamente la rigurosa evaluación y quedamos a su entera disposición.
 ```
 
 ---
 
-### LISTA DE CONTROL PREVIA AL ENVÍO EN OJS (CHECKLIST)
+### LISTA DE CONTROL PREVIA AL REENVÍO EN OJS (CHECKLIST)
 
-- [x] **Sección en OJS:** Artículos Técnicos (cumple con la pauta de 10 a 15 páginas).
-- [x] **Archivo principal (.docx):** Anonimizado mediante eliminación de nombres, afiliaciones y metadatos identificatorios directos; propiedades internas con título `Artículo Técnico - DIFUSIONES`, autor/comentarios vacíos, títulos y subtítulos en 12 pt Times New Roman.
-- [x] **Resumen y Abstract:** Cumplen estrictamente con el rango reglamentario de 250 a 300 palabras (Resumen: 298 palabras; Abstract: 257 palabras).
-- [x] **Tablas:** No se incluyen tablas en la versión actual del manuscrito (0 tablas, 1 figura).
-- [x] **Figura 1 (.png):** 300 DPI reales (1800 × 1260 px, 15.24 cm de ancho) adjunta como archivo complementario independiente e incrustada en DOCX con texto alternativo descriptivo (*Alt Text*) para accesibilidad.
-- [x] **Metadatos OJS:** 5 autores cargados en el orden oficial con afiliación institucional y biografías breves (<150 palabras).
-- [x] **Declaración sobre uso de IA:** Incorporada en el manuscrito bajo la denominación editorial exacta "Declaración sobre uso de IA", identificando herramientas (Antigravity IDE, Claude, Gemini, Copilot) y propósitos, con salvaguarda explícita de no generación de datos ni referencias y asunción plena de autoría humana.
-- [x] **Comentarios al editor:** Incluyen declaración explícita de originalidad, conflictos de interés, financiamiento institucional completo, alcance técnico sin datos de participantes, uso asistido de IA y archivos adjuntos.
+- [x] **Sección en OJS:** Artículos Técnicos (extensión estrictamente verificada dentro de 10 a 15 páginas en Microsoft Word).
+- [x] **Archivo principal (.docx):** `Articulo_Tecnico_Anonimizado.docx` anonimizado exhaustivamente (sin nombres, afiliaciones ni metadatos internos identificatorios; Times New Roman 12 pt, A4, márgenes 2,5 / 3,0 cm, interlineado sencillo).
+- [x] **Carta de respuesta a revisores:** `CARTA_RESPUESTA_REVISORES.docx` anonimizada con trazabilidad punto por punto (Revisor/a A y Revisor/a B).
+- [x] **Resumen y Abstract:** Cumplen estrictamente con el rango de 250 a 300 palabras (Resumen: 284 palabras; Abstract: 263 palabras) y están sincronizados entre manuscrito y metadatos OJS.
+- [x] **Tablas y Figuras (APA 7ª edición):** 3 tablas (Tabla 1: Ciclos DBR; Tabla 2: Seguridad OWASP; Tabla 3: Catálogo de recursos interactivos) con anchos fijos, alineación izquierda y mención explícita de fuente; 1 figura (Figura 1 actualizada en 300 DPI, 1800 × 1260 px, incrustada a 12,4 cm con texto alternativo y adjunta como PNG independiente).
+- [x] **Referencias APA 7ª edición:** 16 referencias verificadas con correspondencia biunívoca 100 % respecto de las citas en el texto.
+- [x] **Declaraciones obligatorias:** Financiamiento anonimizado, Declaración sobre uso de IA en formato oficial y Consideraciones éticas precisando materiales sintéticos vs. práctica curricular ordinaria.
